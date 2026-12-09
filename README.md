@@ -2,7 +2,7 @@
 
 <img src="screenshots/logo.png?v=3" width="96" alt="Photon Gallery Logo" />
 
-# Photon Gallery
+# oppo photos 
 
 **An open-source, privacy-first Android gallery designed around performance and stunning visuals.**
 
