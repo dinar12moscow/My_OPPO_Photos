@@ -1,6 +1,6 @@
 <resources>
     <!-- Application Brand -->
-    <string name="app_name">Photon Gallery</string>
+    <string name="app_name">OPPO Photos</string>
     <string name="app_description">An open-source, privacy-first Android gallery designed around performance and stunning visuals.</string>
 
     <!-- Navigation &amp; Tabs -->
