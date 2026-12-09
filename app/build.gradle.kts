@@ -17,7 +17,7 @@ android {
 
     defaultConfig {
         applicationId = "com.inferno.gallery"
-        minSdk = 31
+        minSdk = 21
         targetSdk = 37
         versionCode = 20
         versionName = "4.4.2"
@@ -108,7 +108,7 @@ androidComponents {
     onVariants { variant ->
         variant.outputs.forEach { output ->
             val abi = output.filters.find { it.filterType == com.android.build.api.variant.FilterConfiguration.FilterType.ABI }?.identifier ?: "universal"
-            output.outputFileName.set("PhotonGallery-$abi.apk")
+            output.outputFileName.set("oppo photos-$abi.apk")
         }
     }
 }
