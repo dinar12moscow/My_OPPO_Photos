@@ -3,8 +3,8 @@
     <style name="Theme.App.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">#000000</item>
         <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
-        <item name="postSplashScreenTheme">@style/Theme.PhotonGallery</item>
+        <item name="postSplashScreenTheme">@style/Theme.oppo photos</item>
     </style>
 
-    <style name="Theme.PhotonGallery" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.oppo photos" parent="android:Theme.Material.Light.NoActionBar" />
 </resources>
