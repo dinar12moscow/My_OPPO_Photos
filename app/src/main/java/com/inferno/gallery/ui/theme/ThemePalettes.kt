@@ -334,7 +334,9 @@ object ThemePalettes {
             "twilight_iris" -> RoyalAmethyst
             "citrus_olive" -> ElectricLime
             "aqua_marine" -> AquaTurquoise
-            else -> DefaultPhotonBlue
+        
+else -> EmeraldMint
+
         }
     }
 }
